@@ -1,342 +1,182 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#161816">
-    <meta
-      name="description"
-      content="Photography by Rushaan Kuduchkar — a decade of seeing differently. Stories in nature, travel, objects, and live events."
-    >
-    <title>Rushaan Kuduchkar — Photographer &amp; Visual Storyteller</title>
-    <link rel="preload" as="image" href="assets/albums/nature/nature-flight.jpg">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rushaan Kuduchkar, photographer</title>
+  <meta name="description" content="Photographs by Rushaan Kuduchkar: stages, gardens, quiet objects, old city streets and passing planes.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Rushaan Kuduchkar, photographer">
+  <meta property="og:description" content="Photographs of stages, gardens, old city streets and passing planes.">
+  <link rel="preload" as="image" href="assets/photos/flight-l.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'calm' : 'walk';</script>
+</head>
+<body>
+  <header class="top">
+    <a class="name" href="#start">Rushaan<br>Kuduchkar</a>
+    <nav aria-label="Main">
+      <button type="button" class="to-all">Photos</button>
+      <a href="#about">About</a>
+      <button type="button" class="sound" aria-pressed="false">Sound<svg viewBox="0 0 36 16" aria-hidden="true"><path d="M1 8 C4 -1 7 -1 10 8 S16 17 19 8 S25 -1 28 8 S33 13 35 8"/></svg></button>
+    </nav>
+  </header>
 
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Rushaan Kuduchkar, home">
-        <span>Rushaan<br>Kuduchkar</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-toggle-label">Menu</span>
-        <span class="menu-toggle-icon" aria-hidden="true"></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#work">Selected work</a>
-        <a href="#albums">Albums</a>
-        <a href="#about">About</a>
-        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="assets/albums/nature/nature-flight.jpg"
-          alt="Towering clouds with birds silhouetted against the sky"
-          fetchpriority="high"
-        >
-        <div class="hero-shade"></div>
-        <div class="hero-content">
-          <h1 id="hero-title">A decade<br>of seeing<br><em>differently.</em></h1>
-          <div class="hero-bottom">
-            <p>Finding the feeling in the fleeting.<br>Photographer &amp; designer · Ahmedabad, India</p>
-            <a class="round-link" href="#work" aria-label="Explore selected work">
-              <span aria-hidden="true">↓</span>
-            </a>
-          </div>
+  <main>
+    <section class="opening" id="start" aria-label="Opening">
+      <div class="first">
+        <div class="hello"><h1>A decade<br>of seeing<br><em>differently.</em></h1><p>Finding the feeling in the fleeting.<br>Photographer and designer in Ahmedabad, India</p></div>
+        <div class="framed">
+          <img src="assets/photos/flight-l.webp" width="771" height="1024" alt="Towering clouds with birds silhouetted against the sky" fetchpriority="high">
+          <!-- the same words again in white, seen only where the photograph is behind them -->
+          <div class="clouds" aria-hidden="true"><div class="hello"><p class="big">A decade<br>of seeing<br><em>differently.</em></p><p>Finding the feeling in the fleeting.<br>Photographer and designer in Ahmedabad, India</p></div></div>
         </div>
-        <p class="hero-index" aria-hidden="true">PHOTOGRAPHY PORTFOLIO 26′</p>
-      </section>
+        <div class="enters"><button type="button" class="enter loud">Start with sound</button><button type="button" class="enter">Start quietly</button></div>
+      </div>
+    </section>
 
-      <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow section-kicker">A collection of moments <span>— 2023 / 25</span></p>
-            <h2 id="work-title">The world,<br><em>as I found it.</em></h2>
-          </div>
-          <p class="section-intro">Light, movement, and the little details that ask us to look twice.</p>
-        </div>
+    <div class="strips"></div>
 
-        <div class="work-grid" id="work-grid">
-          <button
-            class="work-card"
-            type="button"
-            data-title="Serene Movement"
-            data-caption="A bird in flight over the water"
-            aria-label="View Serene Movement"
-          >
-            <span class="work-image"><img src="assets/albums/web/SC-1.jpg" alt="A bird in flight over the water" width="1066" height="1600" loading="lazy"></span>
-            <span class="work-meta"><span>Serene Movement</span><span aria-hidden="true">01 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Through the Old Gate"
-            data-caption="Travel · Old City Tales"
-            aria-label="View Through the Old Gate"
-          >
-            <span class="work-image"><img src="assets/albums/old-city-tales/DSC_5061-web.jpg" alt="Black-and-white view through an old stone gateway, traffic passing in the foreground" width="1800" height="1200" loading="lazy"></span>
-            <span class="work-meta"><span>Through the Old Gate</span><span aria-hidden="true">02 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="The Blue Verse"
-            data-caption="Live events · Festival 25"
-            aria-label="View The Blue Verse"
-          >
-            <span class="work-image"><img src="assets/albums/live-events/events-stage.jpg" alt="Musician performing under atmospheric blue stage light" width="683" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>The Blue Verse</span><span aria-hidden="true">03 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Golden Solitude"
-            data-caption="Nature · A fleeting connection between sky and water"
-            aria-label="View Golden Solitude"
-          >
-            <span class="work-image"><img src="assets/albums/nature/nature-sunset.jpg" alt="Golden light reflected across still water at sunset" width="1538" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>Golden Solitude</span><span aria-hidden="true">04 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Driven by Form"
-            data-caption="Objects · A study in design, desire, and detail"
-            aria-label="View Driven by Form"
-          >
-            <span class="work-image"><img src="assets/albums/objects/objects-car.jpg" alt="Sculptural detail of a Porsche Panamera" width="683" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>Driven by Form</span><span aria-hidden="true">05 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Above the Old City"
-            data-caption="Travel · Old City Tales"
-            aria-label="View Above the Old City"
-          >
-            <span class="work-image"><img src="assets/albums/old-city-tales/web/DSC_5074.jpg" alt="Black-and-white clock tower rising above old rooftops, with birds perched along its roofline" width="1067" height="1600" loading="lazy"></span>
-            <span class="work-meta"><span>Above the Old City</span><span aria-hidden="true">06 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Radiant Grace"
-            data-caption="Live events · Ganesh Chaturthi 25"
-            aria-label="View Radiant Grace"
-          >
-            <span class="work-image"><img src="assets/albums/live-events/events-dance.jpg" alt="Dancer caught in a moment of joyful expression" width="683" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>Radiant Grace</span><span aria-hidden="true">07 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Expressions on Stage"
-            data-caption="A live performance"
-            aria-label="View Expressions on Stage"
-          >
-            <span class="work-image"><img src="assets/albums/web/SC-2.jpg" alt="Rushaan performing under stage lighting" width="1067" height="1600" loading="lazy"></span>
-            <span class="work-meta"><span>Expressions on Stage</span><span aria-hidden="true">08 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="Echoes of Glass &amp; Light"
-            data-caption="Objects · A quiet play of green, shadow, and reflection"
-            aria-label="View Echoes of Glass and Light"
-          >
-            <span class="work-image"><img src="assets/albums/objects/objects-glass.jpg" alt="Glass bottles catching a soft glow against a dark background" width="683" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>Echoes of Glass &amp; Light</span><span aria-hidden="true">09 ↗</span></span>
-          </button>
-          <button
-            class="work-card"
-            type="button"
-            data-title="A Patient Observer"
-            data-caption="Nature · The quiet life at the water's edge"
-            aria-label="View A Patient Observer"
-          >
-            <span class="work-image"><img src="assets/albums/nature/nature-bird.jpg" alt="Bird perched quietly at the water's edge" width="599" height="1024" loading="lazy"></span>
-            <span class="work-meta"><span>A Patient Observer</span><span aria-hidden="true">10 ↗</span></span>
-          </button>
-        </div>
-        <p class="work-note">A few frames from a decade behind the lens. More stories are always unfolding.</p>
-      </section>
-
-      <section class="albums-section section-wrap" id="albums" aria-labelledby="albums-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow section-kicker">Stories in chapters</p>
-            <h2 id="albums-title">A place for<br><em>every collection.</em></h2>
-          </div>
-          <p class="section-intro">Six collections, each with its own point of view — with more stories on the way.</p>
-        </div>
-
-        <div class="album-grid" aria-label="Photo albums">
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="live-events" aria-label="Open Live Events album, 6 photos">
-              <span class="album-art">
-                <img src="assets/albums/live-events/web/DSC_3353.jpg" alt="" width="1068" height="1600" loading="lazy">
-                <span class="album-index">ALBUM 01</span>
-                <span class="album-count">06 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Live Events</h3><span aria-hidden="true">↗</span></div>
-              <p>Music, movement, and the moment.</p>
-            </div>
-          </article>
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="nature" aria-label="Open Nature album, 11 photos">
-              <span class="album-art">
-                <img src="assets/albums/nature/web/DSC_6852.jpg" alt="" width="1800" height="1200" loading="lazy">
-                <span class="album-index">ALBUM 02</span>
-                <span class="album-count">11 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Nature</h3><span aria-hidden="true">↗</span></div>
-              <p>Flowers, birds, and quiet corners of the natural world.</p>
-            </div>
-          </article>
-          <article class="album-card album-card-coming-soon">
-            <div class="album-art album-art--coming-soon">
-              <span class="album-index">ALBUM 07</span>
-              <span class="album-coming-label">COMING SOON</span>
-              <span class="album-count">UPDATING</span>
-            </div>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Coming Soon</h3></div>
-              <p>A new collection is on its way.</p>
-            </div>
-          </article>
-          <article class="album-card album-card-coming-soon">
-            <div class="album-art album-art--coming-soon">
-              <span class="album-index">ALBUM 08</span>
-              <span class="album-coming-label">COMING SOON</span>
-              <span class="album-count">UPDATING</span>
-            </div>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Coming Soon</h3></div>
-              <p>More photographs will arrive here soon.</p>
-            </div>
-          </article>
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="objects" aria-label="Open Objects album, 4 photos">
-              <span class="album-art">
-                <img src="assets/albums/objects/web/DSC_4420.jpg" alt="" width="1800" height="1200" loading="lazy">
-                <span class="album-index">ALBUM 03</span>
-                <span class="album-count">04 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Objects</h3><span aria-hidden="true">↗</span></div>
-              <p>Shape, texture, and light in the everyday.</p>
-            </div>
-          </article>
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="old-city-tales" aria-label="Open Old City Tales album, 6 photos">
-              <span class="album-art">
-                <img src="assets/albums/old-city-tales/web/DSC_5066.jpg" alt="" width="1800" height="1200" loading="lazy">
-                <span class="album-index">ALBUM 04</span>
-                <span class="album-count">06 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Old City Tales</h3><span aria-hidden="true">↗</span></div>
-              <p>Architecture, streets, and quiet details.</p>
-            </div>
-          </article>
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="commercial-shoot" aria-label="Open Commercial Shoot album, 6 photos">
-              <span class="album-art">
-                <img src="assets/albums/commercial-shoot/web/DSC_4549.jpg" alt="" width="1800" height="1220" loading="lazy">
-                <span class="album-index">ALBUM 05</span>
-                <span class="album-count">06 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Commercial Shoot</h3><span aria-hidden="true">↗</span></div>
-              <p>Product-focused images with a playful point of view.</p>
-            </div>
-          </article>
-          <article class="album-card">
-            <button class="album-cover-button" type="button" data-album="planespotting" aria-label="Open Planespotting album, 9 photos">
-              <span class="album-art">
-                <img src="assets/albums/planespotting/web/DSC_5296.jpg" alt="" width="1800" height="1200" loading="lazy">
-                <span class="album-index">ALBUM 06</span>
-                <span class="album-count">09 PHOTOS</span>
-              </span>
-            </button>
-            <div class="album-meta">
-              <div class="album-meta-heading"><h3>Planespotting</h3><span aria-hidden="true">↗</span></div>
-              <p>Aircraft framed in flight and on approach.</p>
-            </div>
-          </article>
+    <dialog class="all" open aria-labelledby="all-name">
+      <div class="all-top"><h2 id="all-name">Photos</h2><button type="button" class="all-shut">Close</button></div>
+      <section class="album" aria-labelledby="all-live-events">
+        <header><h3 id="all-live-events"><a href="#live-events">Live events</a></h3><p>Music, movement, and the moment.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/0169-l.webp" data-id="0169" style="--ar:0.6668"><img src="assets/photos/0169-m.webp" srcset="assets/photos/0169-s.webp 373w, assets/photos/0169-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Guitarist in glasses playing a blue electric guitar beside a patterned curtain" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/3353-l.webp" data-id="3353" style="--ar:0.6676"><img src="assets/photos/3353-m.webp" srcset="assets/photos/3353-s.webp 374w, assets/photos/3353-m.webp 855w" sizes="(max-width: 620px) 94vw, 254px" width="1709" height="2560" alt="Percussionist seated on a dark stage with a mridangam" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/3446-l.webp" data-id="3446" style="--ar:0.6676"><img src="assets/photos/3446-m.webp" srcset="assets/photos/3446-s.webp 374w, assets/photos/3446-m.webp 855w" sizes="(max-width: 620px) 94vw, 254px" width="1709" height="2560" alt="Classical dancer seen from behind in red light, flowers in her hair" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/dance-l.webp" data-id="dance" style="--ar:0.6670"><img src="assets/photos/dance-m.webp" srcset="assets/photos/dance-s.webp 374w, assets/photos/dance-m.webp 683w" sizes="(max-width: 620px) 94vw, 253px" width="683" height="1024" alt="Classical dancer smiling mid-gesture against an orange backdrop" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/stage-l.webp" data-id="stage" style="--ar:0.6670"><img src="assets/photos/stage-m.webp" srcset="assets/photos/stage-s.webp 374w, assets/photos/stage-m.webp 683w" sizes="(max-width: 620px) 94vw, 253px" width="683" height="1024" alt="Vocalist on an outdoor stage in blue smoke" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/sc2-l.webp" data-id="sc2" style="--ar:0.6668"><img src="assets/photos/sc2-m.webp" srcset="assets/photos/sc2-s.webp 373w, assets/photos/sc2-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Performer in glasses smiling under stage light" loading="lazy" decoding="async"></a>
         </div>
       </section>
-
-      <section class="about-section" id="about" aria-labelledby="about-title">
-        <div class="about-image-wrap">
-          <img src="assets/albums/rushaan-kuduchkar.jpg" alt="Rushaan Kuduchkar photographing through a camera" loading="lazy">
-          <span class="image-label">Behind the lens</span>
+      <section class="album" aria-labelledby="all-nature">
+        <header><h3 id="all-nature"><a href="#nature">Nature</a></h3><p>Flowers, birds, and quiet corners of the natural world.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/6811-l.webp" data-id="6811" style="--ar:1.4997"><img src="assets/photos/6811-m.webp" srcset="assets/photos/6811-s.webp 560w, assets/photos/6811-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Small yellow flower among dark green leaves" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/6825-l.webp" data-id="6825" style="--ar:1.4997"><img src="assets/photos/6825-m.webp" srcset="assets/photos/6825-s.webp 560w, assets/photos/6825-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Single yellow flower in front of soft green shadow" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/6852-l.webp" data-id="6852" style="--ar:1.4997"><img src="assets/photos/6852-m.webp" srcset="assets/photos/6852-s.webp 560w, assets/photos/6852-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Magenta bougainvillea with three small white flowers at its centre" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/6863-l.webp" data-id="6863" style="--ar:1.4128"><img src="assets/photos/6863-m.webp" srcset="assets/photos/6863-s.webp 560w, assets/photos/6863-m.webp 1280w" sizes="(max-width: 620px) 94vw, 537px" width="2560" height="1812" alt="Red and orange flower caught in a patch of sun, everything around it dark" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/6951-l.webp" data-id="6951" style="--ar:1.4326"><img src="assets/photos/6951-m.webp" srcset="assets/photos/6951-s.webp 560w, assets/photos/6951-m.webp 1280w" sizes="(max-width: 620px) 94vw, 544px" width="2560" height="1787" alt="Bright green veined leaves among dark purple ones" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/7080-l.webp" data-id="7080" style="--ar:1.4997"><img src="assets/photos/7080-m.webp" srcset="assets/photos/7080-s.webp 560w, assets/photos/7080-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Dark bird with an orange beak on a mossy branch" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/7086-l.webp" data-id="7086" style="--ar:0.6254"><img src="assets/photos/7086-m.webp" srcset="assets/photos/7086-s.webp 350w, assets/photos/7086-m.webp 801w" sizes="(max-width: 620px) 94vw, 238px" width="1601" height="2560" alt="Small yellow bird half hidden between branches" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/7089-l.webp" data-id="7089" style="--ar:1.4997"><img src="assets/photos/7089-m.webp" srcset="assets/photos/7089-s.webp 560w, assets/photos/7089-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Crested bird in a bright gap between dark leaves" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/bird-l.webp" data-id="bird" style="--ar:0.5850"><img src="assets/photos/bird-m.webp" srcset="assets/photos/bird-s.webp 328w, assets/photos/bird-m.webp 599w" sizes="(max-width: 620px) 94vw, 222px" width="599" height="1024" alt="Silhouette of a cormorant on a bare branch above water" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/flight-l.webp" data-id="flight" style="--ar:0.7529"><img src="assets/photos/flight-m.webp" srcset="assets/photos/flight-s.webp 422w, assets/photos/flight-m.webp 771w" sizes="(max-width: 620px) 94vw, 286px" width="771" height="1024" alt="Birds crossing a bank of heavy cloud above a street" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/sunset-l.webp" data-id="sunset" style="--ar:1.5020"><img src="assets/photos/sunset-m.webp" srcset="assets/photos/sunset-s.webp 560w, assets/photos/sunset-m.webp 1280w" sizes="(max-width: 620px) 94vw, 571px" width="1538" height="1024" alt="Sun setting over still water, its reflection a single bright line" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/sc1-l.webp" data-id="sc1" style="--ar:0.6663"><img src="assets/photos/sc1-m.webp" srcset="assets/photos/sc1-s.webp 373w, assets/photos/sc1-m.webp 853w" sizes="(max-width: 620px) 94vw, 253px" width="1066" height="1600" alt="Bird in flight over a misty lake" loading="lazy" decoding="async"></a>
         </div>
-        <div class="about-copy">
-          <p class="eyebrow">A little about me</p>
-          <h2 id="about-title">Looking closer.<br><em>Listening deeper.</em></h2>
-          <p>I’m <strong>Rushaan Kuduchkar</strong>, a photographer and designer from Ahmedabad, Gujarat. What began as curiosity over a decade ago became a way of seeing, feeling, and preserving moments.</p>
-          <p>My work moves between live events, nature, travel, and abstract compositions. As a musician and percussionist, I’m drawn to rhythm and spontaneity — in a crowd, in a landscape, or in the play of light across an ordinary object.</p>
+      </section>
+      <section class="album" aria-labelledby="all-objects">
+        <header><h3 id="all-objects"><a href="#objects">Objects</a></h3><p>Shape, texture, and light in the everyday.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/3728-l.webp" data-id="3728" style="--ar:1.4980"><img src="assets/photos/3728-m.webp" srcset="assets/photos/3728-s.webp 560w, assets/photos/3728-m.webp 1280w" sizes="(max-width: 620px) 94vw, 569px" width="2560" height="1709" alt="Carved wooden bird on a shelf in front of glass bottles" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4420-l.webp" data-id="4420" style="--ar:1.4997"><img src="assets/photos/4420-m.webp" srcset="assets/photos/4420-s.webp 560w, assets/photos/4420-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Yellow drum and cymbal lit against black" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/car-l.webp" data-id="car" style="--ar:0.6670"><img src="assets/photos/car-m.webp" srcset="assets/photos/car-s.webp 374w, assets/photos/car-m.webp 683w" sizes="(max-width: 620px) 94vw, 253px" width="683" height="1024" alt="Porsche steering wheel and dials" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/glass-l.webp" data-id="glass" style="--ar:0.6670"><img src="assets/photos/glass-m.webp" srcset="assets/photos/glass-s.webp 374w, assets/photos/glass-m.webp 683w" sizes="(max-width: 620px) 94vw, 253px" width="683" height="1024" alt="Row of bottles in silhouette under green paper lanterns" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="album" aria-labelledby="all-old-city-tales">
+        <header><h3 id="all-old-city-tales"><a href="#old-city-tales">Old city tales</a></h3><p>Architecture, streets, and quiet details.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/5061-l.webp" data-id="5061" style="--ar:1.4997"><img src="assets/photos/5061-m.webp" srcset="assets/photos/5061-s.webp 560w, assets/photos/5061-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Old stone gateway with traffic passing in front, black and white" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5066-l.webp" data-id="5066" style="--ar:1.4997"><img src="assets/photos/5066-m.webp" srcset="assets/photos/5066-s.webp 560w, assets/photos/5066-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Domed stone tower crossed by a single wire, black and white" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5074-l.webp" data-id="5074" style="--ar:0.6668"><img src="assets/photos/5074-m.webp" srcset="assets/photos/5074-s.webp 373w, assets/photos/5074-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Clock tower with birds along its roof, black and white" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5080-l.webp" data-id="5080" style="--ar:0.6668"><img src="assets/photos/5080-m.webp" srcset="assets/photos/5080-s.webp 373w, assets/photos/5080-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Close view of a hand working against someone’s upper arm, black and white" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5110-l.webp" data-id="5110" style="--ar:0.6668"><img src="assets/photos/5110-m.webp" srcset="assets/photos/5110-s.webp 373w, assets/photos/5110-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Man in white walking through a covered market lane, black and white" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5111-l.webp" data-id="5111" style="--ar:0.6289"><img src="assets/photos/5111-m.webp" srcset="assets/photos/5111-s.webp 352w, assets/photos/5111-m.webp 805w" sizes="(max-width: 620px) 94vw, 239px" width="1610" height="2560" alt="Smiling man with a grey beard in a checked shirt, black and white" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="album" aria-labelledby="all-commercial-shoot">
+        <header><h3 id="all-commercial-shoot"><a href="#commercial-shoot">Commercial shoot</a></h3><p>Product-focused images with a playful point of view.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/4501-l.webp" data-id="4501" style="--ar:1.4696"><img src="assets/photos/4501-m.webp" srcset="assets/photos/4501-s.webp 560w, assets/photos/4501-m.webp 1280w" sizes="(max-width: 620px) 94vw, 558px" width="2560" height="1742" alt="White vintage-style electric cart parked beside yellow flowers" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4549-l.webp" data-id="4549" style="--ar:1.4747"><img src="assets/photos/4549-m.webp" srcset="assets/photos/4549-s.webp 560w, assets/photos/4549-m.webp 1280w" sizes="(max-width: 620px) 94vw, 560px" width="2560" height="1736" alt="White vintage-style electric cart from a low angle by a river" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4583-l.webp" data-id="4583" style="--ar:0.6668"><img src="assets/photos/4583-m.webp" srcset="assets/photos/4583-s.webp 373w, assets/photos/4583-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Rear of the white cart at dusk with tail lights glowing" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4587-l.webp" data-id="4587" style="--ar:0.6668"><img src="assets/photos/4587-m.webp" srcset="assets/photos/4587-s.webp 373w, assets/photos/4587-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Rear of the cart under a wide dusk sky with a plane passing" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4588-l.webp" data-id="4588" style="--ar:0.6668"><img src="assets/photos/4588-m.webp" srcset="assets/photos/4588-s.webp 373w, assets/photos/4588-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="The white cart at dusk with the sun low behind trees" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/4594-l.webp" data-id="4594" style="--ar:0.6668"><img src="assets/photos/4594-m.webp" srcset="assets/photos/4594-s.webp 373w, assets/photos/4594-m.webp 854w" sizes="(max-width: 620px) 94vw, 253px" width="1707" height="2560" alt="Close view of the rear seat and tail lights of the cart" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+      <section class="album" aria-labelledby="all-planespotting">
+        <header><h3 id="all-planespotting"><a href="#planespotting">Planespotting</a></h3><p>Aircraft framed in flight and on approach.</p></header>
+        <div class="sheet">
+          <a class="frame" href="assets/photos/5211-l.webp" data-id="5211" style="--ar:1.4997"><img src="assets/photos/5211-m.webp" srcset="assets/photos/5211-s.webp 560w, assets/photos/5211-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Air India jet on approach with landing gear down" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5296-l.webp" data-id="5296" style="--ar:1.4997"><img src="assets/photos/5296-m.webp" srcset="assets/photos/5296-s.webp 560w, assets/photos/5296-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="IndiGo jet on approach, close enough to read the engine" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5377-l.webp" data-id="5377" style="--ar:1.4997"><img src="assets/photos/5377-m.webp" srcset="assets/photos/5377-s.webp 560w, assets/photos/5377-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="IndiGo turboprop banking in a grey sky" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5382-l.webp" data-id="5382" style="--ar:1.4997"><img src="assets/photos/5382-m.webp" srcset="assets/photos/5382-s.webp 560w, assets/photos/5382-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="The same turboprop climbing, seen from below" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5453-l.webp" data-id="5453" style="--ar:1.4997"><img src="assets/photos/5453-m.webp" srcset="assets/photos/5453-s.webp 560w, assets/photos/5453-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Small twin-propeller plane against slate blue cloud" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5607-l.webp" data-id="5607" style="--ar:1.4997"><img src="assets/photos/5607-m.webp" srcset="assets/photos/5607-s.webp 560w, assets/photos/5607-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Star Air jet descending" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5616-l.webp" data-id="5616" style="--ar:1.4997"><img src="assets/photos/5616-m.webp" srcset="assets/photos/5616-s.webp 560w, assets/photos/5616-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="Star Air jet filling the frame on approach" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5658-l.webp" data-id="5658" style="--ar:1.4997"><img src="assets/photos/5658-m.webp" srcset="assets/photos/5658-s.webp 560w, assets/photos/5658-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="IndiGo turboprop level on approach" loading="lazy" decoding="async"></a>
+          <a class="frame" href="assets/photos/5663-l.webp" data-id="5663" style="--ar:1.4997"><img src="assets/photos/5663-m.webp" srcset="assets/photos/5663-s.webp 560w, assets/photos/5663-m.webp 1280w" sizes="(max-width: 620px) 94vw, 570px" width="2560" height="1707" alt="IndiGo turboprop close by, propellers stopped in motion" loading="lazy" decoding="async"></a>
+        </div>
+      </section>
+    </dialog>
+
+    <section class="about" id="about" data-mode="photo" aria-labelledby="about-name">
+      <svg class="cable" aria-hidden="true"><path pathLength="1"/></svg>
+      <div class="studio">
+        <div class="words">
+          <h2 id="about-name">Looking closer.<br><em>Listening deeper.</em></h2>
+          <p>I’m Rushaan Kuduchkar, a photographer and designer from Ahmedabad, Gujarat. What began as curiosity over a decade ago became a way of seeing, feeling, and preserving moments.</p>
+          <p>My work moves between live events, nature, travel, and abstract compositions. As a musician and percussionist, I’m drawn to rhythm and spontaneity: in a crowd, in a landscape, or in the play of light across an ordinary object.</p>
           <p>Beyond the lens, I explore design, music, and creative technology. For me, every photograph is a small reflection of place, time, and the pulse that connects them all.</p>
         </div>
-      </section>
-
-      <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
-        <p class="eyebrow">Have a story in mind?</p>
-        <h2 id="contact-title">Let’s make<br><em>something lasting.</em></h2>
-        <a class="contact-link" href="mailto:rkuduchkar@gmail.com">
-          <span>rkuduchkar@gmail.com</span>
-          <span class="contact-arrow" aria-hidden="true">↗</span>
-        </a>
-        <div class="contact-details">
-          <span class="contact-detail-label">Phone</span>
-          <a class="contact-phone" href="tel:+919099628683">+91 90996 28683</a>
+        <div class="desk">
+          <div class="modes" role="group" aria-label="Choose a craft"><button type="button" data-mode="photo" aria-pressed="true">Photography</button><button type="button" data-mode="film" aria-pressed="false">Cinematography</button></div>
+          <div class="rig">
+            <svg viewBox="0 0 1000 790" aria-hidden="true">
+              <defs><filter id="grade" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR/><feFuncG/><feFuncB/></feComponentTransfer></filter></defs>
+              <g class="reels"><g><circle cx="255" cy="128" r="98"/><g><circle cx="309" cy="128" r="24"/><circle cx="228" cy="175" r="24"/><circle cx="228" cy="81" r="24"/><circle cx="255" cy="128" r="98" style="fill:none;stroke:none"/></g></g><g><circle cx="690" cy="118" r="108"/><g><circle cx="749" cy="118" r="26"/><circle cx="660" cy="169" r="26"/><circle cx="660" cy="67" r="26"/><circle cx="690" cy="118" r="108" style="fill:none;stroke:none"/></g></g></g>
+              <path class="outline" pathLength="1"/>
+            </svg>
+            <p class="hint" aria-hidden="true"></p>
+            <div class="screen">
+              <div class="picture"><div class="soft"><img class="me" src="assets/photos/portrait-m.webp" width="1066" height="1599" alt="Rushaan Kuduchkar looking through a Nikon camera" loading="lazy" decoding="async" draggable="false"></div><div class="reel"></div></div>
+              <div class="thirds"></div><div class="af"></div><div class="bars"></div>
+              <div class="hud"><b></b><span class="note"></span><span class="count"></span><span class="code"></span></div>
+            </div>
+            <button type="button" class="shutter" aria-label="Take the picture"></button>
+            <button type="button" class="pad" aria-label="Change camera">Change camera</button>
+          </div>
+          <div class="panel still">
+            <header><h3>Colour in Lightroom and Photoshop</h3><span><button type="button" class="go" hidden></button> &nbsp; <button type="button" class="zero">Reset</button></span></header>
+            <div class="sliders"><label>Exposure<input type="range" name="light" min="-1" max="1" step="0.01" value="0"></label><label>Warmth<input type="range" name="warmth" min="-1" max="1" step="0.01" value="0"></label><label>Contrast<input type="range" name="contrast" min="-1" max="1" step="0.01" value="0"></label></div>
+          </div>
+          <div class="panel film">
+            <div><h3>Cut in Premiere Pro</h3><div class="timeline"><div class="clips"></div><input type="range" min="0" max="1" step="0.001" value="0" aria-label="Move through the film"><span class="playhead"></span></div></div>
+            <div><header><h3>Graded in DaVinci Resolve</h3><button type="button" class="zero">Reset</button></header><div class="wheels"><div><span class="wheel" role="slider" tabindex="0" data-name="shadows" aria-label="Shadows colour" aria-valuenow="0" aria-valuetext="neutral"><i></i></span>Shadows</div><div><span class="wheel" role="slider" tabindex="0" data-name="midtones" aria-label="Midtones colour" aria-valuenow="0" aria-valuetext="neutral"><i></i></span>Midtones</div><div><span class="wheel" role="slider" tabindex="0" data-name="highlights" aria-label="Highlights colour" aria-valuenow="0" aria-valuetext="neutral"><i></i></span>Highlights</div></div></div>
+          </div>
         </div>
-        <p class="contact-location">Based in Ahmedabad, Gujarat <span>·</span> Capturing more than just stories</p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a class="footer-name" href="#top">Rushaan Kuduchkar</a>
-      <p>Capturing more than just stories.</p>
-      <p>© <span id="current-year">2026</span> Rushaan Kuduchkar</p>
-      <a class="back-to-top" href="#top">Back to top ↑</a>
-    </footer>
-
-    <dialog class="album-viewer" aria-labelledby="album-viewer-title">
-      <div class="album-viewer-header">
-        <div>
-          <p class="eyebrow">Photo collection</p>
-          <h2 id="album-viewer-title"></h2>
-          <p class="album-viewer-count"></p>
+        <div class="kit">
+          <h3>The cameras I’ve worked with. Pick one up.</h3>
+          <div class="main"><span>Nikon</span><button type="button" data-body="d800" aria-pressed="true">D800</button><button type="button" data-body="d5200" aria-pressed="false">D5200</button><button type="button" data-body="d50" aria-pressed="false">D50</button></div>
+          <div class="rest"><button type="button" data-body="canon" aria-pressed="false">Canon</button><button type="button" data-body="sony" aria-pressed="false">Sony Alpha</button></div>
         </div>
-        <button class="album-viewer-close" type="button" aria-label="Close album">Close <span aria-hidden="true">×</span></button>
       </div>
-      <div class="album-photo-grid"></div>
-    </dialog>
+      <div class="contact" id="contact">
+        <div class="prints" aria-hidden="true"></div>
+        <h2>Let’s make<br><em>something lasting.</em></h2>
+        <p class="mail"><a href="mailto:rkuduchkar@gmail.com">rkuduchkar@gmail.com</a></p>
+        <p><a href="tel:+919099628683">+91 90996 28683</a></p>
+      </div>
+    </section>
+  </main>
+  <footer><p>© 2026 Rushaan Kuduchkar</p><a href="#start">Back to the start</a></footer>
 
-    <dialog class="lightbox" aria-label="Photograph viewer">
-      <button class="lightbox-close" type="button" aria-label="Close photograph viewer">Close <span aria-hidden="true">×</span></button>
-      <figure>
-        <img class="lightbox-image" alt="">
-        <figcaption>
-          <span class="lightbox-title"></span>
-          <span class="lightbox-caption"></span>
-        </figcaption>
-      </figure>
-    </dialog>
-  </body>
+  <dialog class="view" tabindex="-1" aria-label="Photograph">
+    <div class="stage"></div>
+    <div class="bar">
+      <p class="cap" aria-live="polite"><b></b><span></span></p>
+      <div><button type="button" class="prev">Previous</button><button type="button" class="next">Next</button><button type="button" class="shut">Close</button></div>
+    </div>
+  </dialog>
+
+  <script src="photos.js"></script>
+  <script src="figures.js"></script>
+  <script src="sound.js"></script>
+  <script src="script.js"></script>
+  <script src="studio.js"></script>
+</body>
 </html>
